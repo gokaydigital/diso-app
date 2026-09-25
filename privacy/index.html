@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gizlilik Politikası | Dişo</title>
+<meta name="description" content="Dişo mobil uygulaması gizlilik politikası" />
+<link rel="icon" href="../icon.png" />
+<style>
+  :root {
+    --primary: #075226;
+    --primary-deep: #043a1a;
+    --ink: #1c2620;
+    --muted: #5b6b62;
+    --surface: #f4f8f5;
+    --line: #dbe6de;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--surface);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, var(--primary-deep), var(--primary));
+    color: var(--white);
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header .eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: #e8c96a;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 800;
+  }
+  header p {
+    margin: 10px auto 0;
+    max-width: 520px;
+    color: rgba(255,255,255,0.82);
+    font-size: 15px;
+  }
+  main {
+    max-width: 720px;
+    margin: -20px auto 60px;
+    padding: 0 20px;
+  }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(7, 82, 38, 0.06);
+  }
+  h2 {
+    font-size: 18px;
+    color: var(--primary-deep);
+    margin: 0 0 10px;
+  }
+  p, li { color: var(--ink); font-size: 15px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin-bottom: 6px; }
+  .ok { color: var(--primary); font-weight: 700; }
+  .no { color: #a3372a; font-weight: 700; }
+  .updated {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin: 24px 0 0;
+  }
+  a { color: var(--primary); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 0 20px 40px;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Dişo · Mobil Uygulama</div>
+    <h1>Gizlilik Politikası</h1>
+    <p>Çocuklar için hazırlanmış fırçalama alışkanlığı uygulaması. Bu sayfa, uygulamanın hangi veriyi topladığını ve topladığı veriyi nasıl kullandığını açıklar.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>1. Bu politika neyi kapsar?</h2>
+      <p>Bu politika yalnızca <strong>Dişo mobil uygulamasını</strong> kapsar.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Uygulamada toplanan veriler</h2>
+      <ul>
+        <li><strong>Çocuk profili:</strong> serbestçe seçilen bir takma ad, yaş bandı (2–5 veya 6–10) ve bir avatar simgesi.</li>
+        <li><strong>Fırçalama geçmişi:</strong> tamamlanan sabah/akşam oturumlarının tarihi, saati ve süresi.</li>
+        <li><strong>Tercihler:</strong> ses yönlendirmesi, dokunsal geri bildirim ve hatırlatma saati ayarları.</li>
+      </ul>
+      <p>Bunların dışında hiçbir bilgi istenmez veya kaydedilmez.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Toplanmayan veriler</h2>
+      <ul>
+        <li><span class="no">✕</span> Tam ad, doğum tarihi veya kimlik bilgisi</li>
+        <li><span class="no">✕</span> Sağlık kaydı, teşhis veya tedavi bilgisi</li>
+        <li><span class="no">✕</span> Konum, telefon numarası veya e-posta adresi</li>
+        <li><span class="no">✕</span> Reklam kimlikleri, üçüncü taraf analitik veya izleme</li>
+        <li><span class="no">✕</span> Kamera, mikrofon veya fotoğraf erişimi</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Veriler nerede saklanır?</h2>
+      <p>Tüm veriler öncelikle <strong>cihazınızda</strong> saklanır. Uygulama hesap oluşturmaz; herhangi bir sunucuya veri gönderilmez.</p>
+      <p>iOS cihazlarda, profil ve fırçalama geçmişi ayrıca <strong>sizin kendi iCloud hesabınıza</strong> (Apple'ın <code>NSUbiquitousKeyValueStore</code> teknolojisiyle) yedeklenir. Bu yedek yalnızca aynı Apple ID'ye bağlı bir cihazda uygulamayı yeniden kurduğunuzda geçmişinizi geri getirmek içindir — bu veriye geliştirici erişemez, veri Apple'ın sizin kontrolünüzdeki iCloud altyapısında kalır. Android ve web'de bulut yedeği yoktur.</p>
+      <p>Ebeveyn alanındaki <strong>"Tüm yerel verileri sil"</strong> seçeneği, cihazdaki ve iCloud'daki bu veriyi anında ve geri alınamaz şekilde siler.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Bildirimler</h2>
+      <p>Fırçalama hatırlatmaları, işletim sisteminizin yerel bildirim sistemi üzerinden cihazınızda planlanır. Uzaktan (push) bildirim gönderen bir sunucumuz yoktur.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. Üçüncü taraflarla paylaşım</h2>
+      <p><span class="ok">Veri satılmaz, kiralanmaz veya pazarlama amacıyla paylaşılmaz.</span> Uygulama içinde analitik, reklam veya izleme SDK'sı bulunmaz.</p>
+    </div>
+
+    <div class="card">
+      <h2>7. Çocukların gizliliği</h2>
+      <p>Uygulama, düzenli fırçalama alışkanlığını desteklemek amacıyla hazırlanmıştır. Kurulum bir ebeveyn tarafından yapılır. Yukarıda belirtildiği gibi kimliklendirici veya hassas veri toplanmadığı için uygulama, çocuğunuz hakkında üçüncü kişilerin erişebileceği hiçbir kayıt oluşturmaz.</p>
+    </div>
+
+    <div class="card">
+      <h2>8. Haklarınız</h2>
+      <p>6698 sayılı KVKK kapsamında, işlenen veri hakkında bilgi talep etme ve silinmesini isteme hakkına sahipsiniz. Uygulamadaki veriler zaten sizin cihazınızda/iCloud'unuzda olduğu için bu hakkı "Tüm yerel verileri sil" ile doğrudan kendiniz kullanabilirsiniz. Ek sorularınız için aşağıdaki iletişim adresinden bize ulaşabilirsiniz.</p>
+    </div>
+
+    <div class="card">
+      <h2>9. İletişim</h2>
+      <p>Bu politika veya uygulamadaki verileriniz hakkında sorularınız için: <a href="mailto:gokay.digital@gmail.com">gokay.digital@gmail.com</a></p>
+    </div>
+
+    <p class="updated">Son güncelleme: 25 Eylül 2026 · Uygulamaya yeni özellikler eklendikçe bu sayfa güncellenir.</p>
+  </main>
+
+  <footer>Dişo</footer>
+</body>
+</html>
